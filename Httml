@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Pertama Saya</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Halo, ini website pertama saya!</h1>
+    <p>Dibuat dari nol pakai HTML + CSS 🚀</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Tentang Saya</h2>
+      <p>Saya sedang belajar bikin website dari awal. Tujuan saya adalah bisa punya website sendiri.</p>
+    </section>
+
+    <section>
+      <h2>Kontak</h2>
+      <p>Email: contoh@email.com</p>
+      <p>Instagram: @username</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Website Pertama Saya</p>
+  </footer>
+</body>
+</html>
